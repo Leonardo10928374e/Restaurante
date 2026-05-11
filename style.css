@@ -1,0 +1,123 @@
+:root {
+    --primary: #000000;
+    --bg: #ffffff;
+    --text: #333333;
+    --grey: #f4f4f4;
+    --border: #e0e0e0;
+    --transition: all 0.3s ease;
+}
+
+/* Header */
+header {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffb95e;
+    box-shadow: 0px 10px 10px var(--primary);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2;
+}
+
+.logo {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.img {
+    border-radius: 5%;
+}
+
+/* Corpo */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #df7e00;
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Botões */
+.botao {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: var(--primary);
+    text-decoration: none;
+    border-radius: 4px;
+    border: 1px solid;
+    transition: var(--transition);
+    cursor: pointer;
+    font-family: inherit;
+    transition: var(--transition);
+    box-shadow: 0px 10px 10px var(--primary);
+}
+
+#container-menu {
+    max-width: 500px;
+    margin: auto;
+    background: rgb(255, 174, 1);
+    padding: 20px;
+    border-radius: 10%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.botoes-grid {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 20px;
+    margin: auto;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    box-shadow: 0px 10px 10px var(--primary);
+    transition: var(--transition);
+    background: #1fb43f;
+}
+
+.btn-sair {
+    background: #dc3545;
+}
+
+.btn-sair:hover {
+    background: #c82333;
+}
+
+#exibicao {
+    margin-top: 20px;
+    text-align: left;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+input,
+select {
+    padding: 8px;
+    margin: 5px;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Menu Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">RESTAURANTE DO ISMAEL</div>
+        </nav>
+    </header>
+
+    <div id="tela-inicial">
+        <h1>Bem-vindo ao Restaurante de altíssima classe😎👍👇</h1>
+        <img class="img" src="intro-restaurant-plaza.jpg" alt="Estabelecimento">
+        <br>
+        <button class="botao" onclick="entrar()">Entrar</button>
+    </div>
+
+    <div id="container-menu" class="hidden">
+        <h2>Menu de Opções</h2>
+        <div class="botoes-grid">
+            <button onclick="mostrarFormulario()">1. Cadastrar Item</button>
+            <button onclick="listar('todos')">2. Exibir todo o menu</button>
+            <button onclick="listar('Prato')">3. Somente Pratos</button>
+            <button onclick="listar('Bebida')">4. Somente Bebidas/Sucos</button>
+            <button onclick="listar('Lanche')">5. Somente Lanches</button>
+            <button onclick="sair()" class="btn-sair">6. Sair</button>
+        </div>
+
+        <div id="form-cadastro" class="hidden">
+            <h3>Cadastrar Novo Item</h3>
+            <select id="tipo">
+                <option value="Prato">Prato</option>
+                <option value="Bebida">Bebida</option>
+                <option value="Lanche">Lanche</option>
+            </select>
+            <input type="text" id="nome" placeholder="Nome do item">
+            <input type="number" id="preco" placeholder="Preço">
+            <button onclick="salvarItem()">Salvar</button>
+        </div>
+
+        <div id="exibicao"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
